@@ -1,0 +1,11 @@
+[
+  {
+    "id": "MUON-REST",
+    "project": "LeanMuonDerivation",
+    "question": "Does the C19 action select a second spin-one-half rest gap on the same background?",
+    "gap": "Classify the remaining coupled homogeneous modes and prove a same-background spinor readout and an isolated dimensionless mass ratio.",
+    "source": "PLAN.md",
+    "topics": ["dirac"],
+    "known": ["LeanMuon.homogeneous_static_iff", "LeanMuon.stationary_chi_ratio_bound", "LeanMuon.transverse_force_along_line"]
+  }
+]
