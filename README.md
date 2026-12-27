@@ -36,3 +36,5 @@ local compiled declarations against Lean's standard axiom allowlist.
 The project depends on [C19Core at the reviewed revision](https://github.com/gpartin/C19Core/tree/0bf8f898a7d44ce08b3eb03e52262fed489e6a40).
 The verifier follows that project's compiled audit pattern.
 Research direction is human-led and Lean implementation is AI-assisted.
+
+[Support independent mathematical research](https://emergentphysicslab.com/sponsor)
