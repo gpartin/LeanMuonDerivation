@@ -7,4 +7,4 @@ name = "LeanMuonDerivation"
 [[require]]
 name = "C19Core"
 git = "https://github.com/gpartin/C19Core.git"
-rev = "0bf8f898a7d44ce08b3eb03e52262fed489e6a40"
+rev = "6e13055f085dd4d867eaabdab9ec70e44fb68b7c"
