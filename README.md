@@ -27,13 +27,13 @@ See [the plan and proof provenance](PLAN.md).
 
 ## Verification
 
-Use Lean 4.36.0 and the committed Lake manifest. A standalone checkout
+Use Lean 4.37.0 and the committed Lake manifest. A standalone checkout
 can use `lake exe cache get` followed by `python -B verify.py`. In a
 configured [C19Workspace](https://github.com/gpartin/C19Workspace), use
 `python -X utf8 c19.py verify LeanMuonDerivation`. The audit checks all
 local compiled declarations against Lean's standard axiom allowlist.
 
-The project depends on [C19Core at the reviewed revision](https://github.com/gpartin/C19Core/tree/0bf8f898a7d44ce08b3eb03e52262fed489e6a40).
+The project depends on [C19Core at the reviewed revision](https://github.com/gpartin/C19Core/tree/6e13055f085dd4d867eaabdab9ec70e44fb68b7c).
 The verifier follows that project's compiled audit pattern.
 Research direction is human-led and Lean implementation is AI-assisted.
 
